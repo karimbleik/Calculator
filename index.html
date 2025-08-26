@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyCalculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <!-- You can replace text with an actual logo image -->
+    <h1 class="logo">CALCULATOR</h1>
+  </header>
+
+  <main>
+    <div class="calculator">
+
+        <input type="text" class="display" disabled>
+        <div class="buttons">
+            <button>sin</button>
+            <button>cos</button>
+            <button>tan</button>
+            <button>√</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>/</button>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>*</button>
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>-</button>
+            <button>0</button>
+            <button>.</button>
+            <button>=</button>
+            <button>+</button>
+            <button>AC</button>
+            <button>EC</button>
+            <button>%</button>
+            <button data-value="^">x<sup>y</sup></button>
+            <button>ans</button>
+        </div>
+
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+
+    <section class="tutorial">
+    <h2>Tutorial — How to use this calculator</h2>
+    <table class="tutorial-table">
+    <thead>
+      <tr>
+        <th>Operation</th>
+        <th>Button</th>
+        <th>What it does</th>
+        <th>Example</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Addition</td><td class="mono">+</td><td>Adds two numbers</td><td class="mono">2+3 → 5</td><td>Standard addition</td></tr>
+      <tr><td>Subtraction</td><td class="mono">-</td><td>Subtracts right from left</td><td class="mono">7-2 → 5</td><td>Negative results allowed</td></tr>
+      <tr><td>Multiplication</td><td class="mono">*</td><td>Multiplies</td><td class="mono">4*5 → 20</td><td>You may see × visually</td></tr>
+      <tr><td>Division</td><td class="mono">/</td><td>Divides left by right</td><td class="mono">10/2 → 5</td><td>Division by zero → Infinity</td></tr>
+      <tr><td>Decimal</td><td class="mono">.</td><td>Fractional numbers</td><td class="mono">2.5+1.25 → 3.75</td><td>Use to enter decimals</td></tr>
+      <tr><td>Percent</td><td class="mono">%</td><td>Context-aware percent of previous operand</td><td class="mono">100-20% → 80<br>52+25-50% → 64.5</td><td>Press % after the number; then =</td></tr>
+      <tr><td>Exponent</td><td class="mono">x<sup>y</sup> (internally ^)</td><td>Power (x^y)</td><td class="mono">2^3 → 8</td><td>Displayed as superscript, converted to JS ** internally</td></tr>
+      <tr><td>Square root</td><td class="mono">√</td><td>Square root of current value</td><td class="mono">9 then √ → 3</td><td>Applies to evaluated input</td></tr>
+      <tr><td>Trig</td><td class="mono">sin / cos / tan</td><td>Trigonometric functions</td><td class="mono">1.5708 then sin → ≈1</td><td>Functions expect radians</td></tr>
+      <tr><td>Clear / Backspace</td><td class="mono">AC / EC</td><td>Clear all / remove last char</td><td class="mono">AC → clear<br>123 then EC → 12</td><td>EC is single-character backspace</td></tr>
+      <tr><td>Evaluate</td><td class="mono">=</td><td>Compute the expression</td><td class="mono">(2+3)*4 = → 20</td><td>Operator precedence applies</td></tr>
+      <tr><td>Answer</td><td class="mono">ans</td><td>Display last answer</td><td class="mono">2+3 = → 5, then ans → 5 </td><td>Recalls the last calculated result </td></tr>
+    </tbody>
+  </table>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Karim Bleik. All rights reserved.©</p>
+  </footer>
+
+</body>
+</html>

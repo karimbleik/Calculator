@@ -1,0 +1,214 @@
+html, body {
+      min-height: 100%;          
+      margin: 0;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-image: url(images/calcbackground.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      color: white;
+      background-attachment: fixed;
+    }
+
+    header {
+      width: 100%;
+      padding: 10px 0;
+      text-align: center;
+      backdrop-filter: blur(5px); 
+    }
+
+    .logo {
+      font-size: clamp(3rem, 5vw, 3rem); 
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #570527b9, #0c0335, #60a5fa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 2s infinite alternate;
+    }
+
+    .logo span {
+      color: #fbbf24;
+    }
+
+    @keyframes glow {
+      0% {
+        text-shadow: 0 0 10px #60a5fa, 0 0 20px #60a5fa;
+      }
+      100% {
+        text-shadow: 0 0 20px #f87171, 0 0 40px #f87171;
+      }
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        align-items: center;
+        margin-top: 3rem;
+    }
+
+    .calculator {
+        background: rgba(195, 210, 228, 0.7);
+        display: grid;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        gap: 20px;
+        width: 300px;
+    }
+
+    .display {
+        height: 40px;
+        font-size: 1.5rem;
+        border-radius: 10px;
+        text-align: right;
+        color: purple;
+    }
+
+    .buttons {
+        display: grid;
+        grid-template-columns: repeat(4 , 1fr);
+        gap: 10px;
+    }
+
+    button {
+      padding: 20px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      color: purple;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    button:hover {
+      background: #555;
+    }
+
+    .tutorial {
+      display: inline;
+      width: 100%;
+      max-width: 900px;
+      margin: 2.5rem auto;
+      color: white;
+      backdrop-filter: blur(4px);
+      padding: 1rem;
+      border-radius: 12px;
+    }
+
+    .tutorial h2 {
+      font-size: 2rem;
+      margin-bottom: 0.6rem;
+      color: white;
+      text-align: center;
+    }
+
+    .tutorial-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgba(19, 17, 17, 0.315);
+      overflow: hidden;
+      border-radius: 8px;
+    }
+
+    .tutorial-table th,
+    .tutorial-table td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      font-size: 0.95rem;
+    }
+
+    .tutorial-table thead th {
+      background: rgba(255,255,255,0.03);
+      color: #f8f8ff;
+      font-weight: 600;
+    }
+
+    .tutorial-table tbody tr:hover {
+      background: rgba(255,255,255,0.02);
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace;
+      white-space: nowrap;
+    }
+
+
+    @media screen and (max-width: 768px) {
+      .tutorial {
+        padding: 0.5rem;
+        margin: 1.5rem 0.5rem;
+      }
+
+      .tutorial-table {
+        font-size: 0.85rem;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .tutorial-table th,
+      .tutorial-table td {
+        padding: 8px 6px;
+        min-width: 80px;
+      }
+
+      .tutorial-table th:first-child,
+      .tutorial-table td:first-child {
+        min-width: 100px;
+      }
+
+      .tutorial-table th:nth-child(3),
+      .tutorial-table td:nth-child(3) {
+        min-width: 120px;
+      }
+
+      .tutorial-table th:nth-child(4),
+      .tutorial-table td:nth-child(4) {
+        min-width: 140px;
+      }
+
+      .tutorial-table th:last-child,
+      .tutorial-table td:last-child {
+        min-width: 160px;
+      }
+    }
+
+    @media screen and (max-width: 480px) {
+      .tutorial-table {
+        font-size: 0.8rem;
+      }
+
+      .tutorial-table th,
+      .tutorial-table td {
+        padding: 6px 4px;
+      }
+
+      .tutorial h2 {
+        font-size: 1.2rem;
+      }
+    }
+
+    .footer {
+      padding: 1.5rem 1rem;
+      text-align: center;
+      
+}
+    
+
+.footer p {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+    
